@@ -1,4 +1,4 @@
-# Attributes vs. Entities in input format
+# Attributes vs. Entities in Input Format
 
 Hoi Michi
 
