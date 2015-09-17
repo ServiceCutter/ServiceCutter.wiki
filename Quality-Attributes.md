@@ -1,4 +1,4 @@
-# Coupling
+# Coupling / Domain Model
 
 Mapping from domain model to quality attributes
 
