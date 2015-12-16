@@ -83,6 +83,8 @@ TODO: entity-erweiterung durch inheritance und composition beschreiben.
 }
 ```
 
-Relevant coupling criteria:
+
+## Relevant coupling criteria
+
 * [[CC-1 Identity & Lifecycle Commonality]]
 * [[CC-2 Semantic Proximity]]
