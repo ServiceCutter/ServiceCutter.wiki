@@ -1,6 +1,8 @@
 An aggregate is a pattern from Domain Driven Design. 
 
-"An Aggregate is a group of associated objects which are considered as one unit with regard to data changes." (quote from "[Domain-Driven Design Quickly](http://www.infoq.com/minibooks/domain-driven-design-quickly)"
+> An Aggregate is a group of associated objects which are considered as one unit with regard to data changes. 
+>
+> [Domain-Driven Design Quickly](http://www.infoq.com/minibooks/domain-driven-design-quickly)
 
 * Martin Fowler on [Aggregates](http://martinfowler.com/bliki/DDD_Aggregate.html)
 
