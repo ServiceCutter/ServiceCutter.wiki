@@ -1,6 +1,8 @@
 
 - ccs png machen und einbauen
 
+list:
+
 * [[CC-1 Identity & Lifecycle Commonality]]
 * [[CC-2 Semantic Proximity]]
 * [[CC-3 Shared Owner]]
