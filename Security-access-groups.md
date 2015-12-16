@@ -28,6 +28,7 @@ A security access group represents a group of nanoentities that share a common [
 }
 ```
 
+JSON Schema to validate the file: [ServiceCutter/Samples/JSONSchema_2_user_representations.json](https://github.com/ServiceCutter/ServiceCutter/blob/master/Samples/JSONSchema_2_user_representations.json)
 
 ## Relevant coupling criteria
 
