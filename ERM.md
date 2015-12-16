@@ -1,4 +1,11 @@
-An entity–relationship model consists of data fields, entities and relationships. The data fields are imported as nanoentitites, the entities and relationships of type _composition_ as [[Identity & Lifecycle Commonality|CC-1 Identity & Lifecycle Commonality]] and relationships of type _aggegation_ as [[Semantic Proximity|CC-2 Semantic Proximity]].
+An entity–relationship model consists of data fields, entities and relationships. The data fields are imported as nanoentitites, the entities and relationships of type _composition_/_inheritance_ as [[Identity & Lifecycle Commonality|CC-1 Identity & Lifecycle Commonality]] and relationships of type _aggegation_ as [[Semantic Proximity|CC-2 Semantic Proximity]].
+
+Relationship types:
+* `INHERITANCE`
+* `AGGREGATION`
+* `COMPOSITION`
+
+TODO: entity-erweiterung durch inheritance und composition beschreiben.
 
 ## Sample file
 
