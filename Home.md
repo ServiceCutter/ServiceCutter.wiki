@@ -1,3 +1,3 @@
-intro
+For a functional overview, please consult the [Service Cutter Tutorial](https://servicecutter.github.io/)
 
-link to [[User representations]]
+This wiki focuses on the import of [[User Representations]] and lists all 16 [[Coupling-Criteria]].
