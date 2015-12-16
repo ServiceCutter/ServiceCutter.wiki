@@ -1,6 +1,8 @@
 
 - ccs png machen und einbauen
 
+catalog png
+
 list:
 
 * [[CC-1 Identity & Lifecycle Commonality]]
