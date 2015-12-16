@@ -1,5 +1,10 @@
-TODO introduce, alternative to ERM
+The entity is a pattern from Domain Driven Design.
 
+> Some objects are not defined primarily by their attributes.
+> They represent a thread of identity that runs through time
+> and often across distinct representations.
+
+We map entities to [[Identity & Lifecycle Commonality|CC-1 Identity & Lifecycle Commonality]].
 
 # Sample file
 
