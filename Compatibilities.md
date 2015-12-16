@@ -8,7 +8,7 @@ The keys are:
 * `storageSimilarity` for [[Storage Similarity|CC-11 Storage Similarity]]
 * `securityCriticality` for [[Security Criticality|CC-15 Security Criticality]]
 
-The available characteristics are available on the cards of the correspoding coupling criteria.
+The available characteristics are available on the cards of the correspoding coupling criterion. When no characteristic is imported, the default value is used.
 
 # Sample file
 
