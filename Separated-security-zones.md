@@ -1,6 +1,4 @@
-
-TODO introduce
-
+Separated security zones represent groups of nanoentities that should not be combined into a common service.
 
 # Sample file
 
