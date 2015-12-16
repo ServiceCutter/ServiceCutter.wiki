@@ -1,4 +1,4 @@
-
+Shared owner group represents a person, role or department that is responsible for a group of nanoentities.
 
 ## Sample file
 
