@@ -1,0 +1,1 @@
+![CC Card 5](https://raw.githubusercontent.com/ServiceCutter/ServiceCutter/master/CC-Cards/cc-5.png)
