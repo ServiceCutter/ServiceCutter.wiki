@@ -89,7 +89,7 @@ TODO: entity-erweiterung durch inheritance und composition beschreiben.
 }
 ```
 
-JSON Schema to validate the file: [ServiceCutter/Samples/JSONSchema_1_model.json](https://raw.githubusercontent.com/ServiceCutter/ServiceCutter/master/Samples/JSONSchema_1_model.json)
+JSON Schema to validate the file: [ServiceCutter/Samples/JSONSchema_1_model.json](https://github.com/ServiceCutter/ServiceCutter/blob/master/Samples/JSONSchema_1_model.json)
 
 ## Relevant coupling criteria
 
