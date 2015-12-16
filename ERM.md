@@ -11,7 +11,7 @@ Relationship type keys to be used in the import file:
 * `AGGREGATION`
 * `COMPOSITION`
 
-TODO: entity-erweiterung durch inheritance und composition beschreiben.
+_Please note: The Service Cutter considers entities connected with an inheritance or a composition to have one [[Identity & Lifecycle|CC-1 Identity & Lifecycle Commonality]]. Example: Booking inherits from Transaction and has a composition to BookingItem. All three entities are coupled into a single lifecycle in the Service Cutter._
 
 ## Sample file
 
