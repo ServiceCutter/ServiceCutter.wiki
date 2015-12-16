@@ -65,6 +65,8 @@ _Please note: The Service Cutter considers entities connected with an inheritanc
 
 JSON Schema to validate the file: [ServiceCutter/Samples/JSONSchema_1_model.json](https://github.com/ServiceCutter/ServiceCutter/blob/master/Samples/JSONSchema_1_model.json)
 
+Online Validator: [www.jsonschemavalidator.net](http://www.jsonschemavalidator.net/)
+
 ## Relevant coupling criteria
 
 * [[CC-1 Identity & Lifecycle Commonality]]
