@@ -1,1 +1,1 @@
-[Tutorial](https://servicecutter.github.io/) | [Source Code](https://github.com/ServiceCutter/ServiceCutter) | [Wiki](https://github.com/ServiceCutter/ServiceCutter/wiki)
+[Tutorial](https://servicecutter.github.io/) - [Source Code](https://github.com/ServiceCutter/ServiceCutter) - [Wiki](https://github.com/ServiceCutter/ServiceCutter/wiki)
