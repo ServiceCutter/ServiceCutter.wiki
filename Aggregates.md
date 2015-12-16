@@ -4,11 +4,13 @@ An aggregate is a pattern from Domain Driven Design.
 >
 > [Domain-Driven Design Quickly](http://www.infoq.com/minibooks/domain-driven-design-quickly)
 
-Martin Fowler [writes](http://martinfowler.com/bliki/DDD_Aggregate.html):
+Martin Fowler writes:
 
 > Aggregates are the basic element of transfer of data storage - you request to load or save whole aggregates. Transactions should not cross aggregate boundaries.
+>
+> [DDD_Aggregate](http://martinfowler.com/bliki/DDD_Aggregate.html)
 
-We map aggregates to [[Consistency Constraints|CC-9 Consistency Constraint]]
+We map aggregates to [[Consistency Constraints|CC-9 Consistency Constraint]].
 
 # Sample file
 
