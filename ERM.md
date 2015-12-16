@@ -3,9 +3,7 @@ An entity–relationship model consists of data fields, entities and relationshi
 ERM Element | Service Cutter Element
 ------- | -----
 Field | Nanoentity
-Entity | A group of nanoentities sharing an [[Identity & Lifecycle|CC-1 Identity & Lifecycle Commonality]]
-Inheritance | todo
-Composition | todo
+Entity, Inheritance, Composition | A group of nanoentities sharing an [[Identity & Lifecycle|CC-1 Identity & Lifecycle Commonality]]
 Aggregation | Nanoentities with a [[Semantic Proximity|CC-2 Semantic Proximity]]
 
 Relationship type keys to be used in the import file:
