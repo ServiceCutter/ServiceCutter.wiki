@@ -30,6 +30,8 @@ We map aggregates to [[Consistency Constraints|CC-9 Consistency Constraint]].
 }
 ```
 
+JSON Schema to validate the file: [ServiceCutter/Samples/JSONSchema_2_user_representations.json](https://github.com/ServiceCutter/ServiceCutter/blob/master/Samples/JSONSchema_2_user_representations.json)
+
 ## Relevant coupling criteria
 
 * [[CC-9 Consistency Constraint]]
