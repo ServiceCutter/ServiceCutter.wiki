@@ -1,4 +1,4 @@
-A coupling criterion describes a reason why two nanoentities should or should not be
+A coupling criterion describes an architecturally significant requirement why two nanoentities should or should not be
 owned by the same service. These criteria define the semantic model on which the Service
 Cutter is built on.
 
