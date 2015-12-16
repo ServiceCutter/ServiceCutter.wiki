@@ -82,6 +82,6 @@ An example for an ERM file:
 }
 ```
 
-Lost of coupling criteria:
+Relevant coupling criteria:
 * [[CC-1 Identity & Lifecycle Commonality]]
 * [[CC-2 Semantic Proximity]]
