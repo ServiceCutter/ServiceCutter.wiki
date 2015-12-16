@@ -1,6 +1,4 @@
-
-TODO introduce
-
+A security access group represents a group of nanoentities that share a common [[|Security Context|CC-14 Security Contextuality]].
 
 # Sample file
 
