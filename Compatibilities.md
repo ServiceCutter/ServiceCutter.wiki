@@ -1,12 +1,12 @@
-TODO introduce
+Compatibilities can be used to import all coupling criteria of type "Compatability".
 
-Keys:
-* `contentVolatility`
-* `structuralVolatility`
-* `availability`
-* `consistency`
-* `storageSimilarity`
-* `securityCriticality`
+The keys are:
+* `contentVolatility` for [[Content Volatility|CC-8 Content Volatility]]
+* `structuralVolatility` for [[Structural Volatility|CC-4 Structural Volatility]]
+* `availabilityCriticality` for [[Availability Criticality|CC-7 Availability Criticality]]
+* `consistencyCriticality` for [[Consistency Criticality|CC-6 Consistency Criticality]]
+* `storageSimilarity` for [[Storage Similarity|CC-11 Storage Similarity]]
+* `securityCriticality` for [[Security Criticality|CC-15 Security Criticality]]
 
 # Sample file
 
