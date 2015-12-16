@@ -1,5 +1,4 @@
-TODO introduce
-
+A predefined service represents a service that already exists and and therefore is harder or impossible to change.
 
 # Sample file
 
