@@ -1,7 +1,7 @@
 * [[Home]]
 * [[User Representations]]
-  * use case
-  * foo
-  * bar
+  * [[ERM]]
+  * [[Use Cases]]
+  * ...
 * [[Coupling Criteria]]
 * [[Advanced Configuration]]
