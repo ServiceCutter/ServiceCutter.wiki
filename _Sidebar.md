@@ -3,3 +3,4 @@
   * use case
   * foo
   * bar
+* [[Advanced Configuration]]
