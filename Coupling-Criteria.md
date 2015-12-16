@@ -1,6 +1,8 @@
-![Coupling Criteria Catalog](https://raw.githubusercontent.com/ServiceCutter/ServiceCutter/master/CC-Cards/CouplingCatalog.png)
+A coupling criterion describes a reason why two nanoentities should or should not be
+owned by the same service. These criteria define the semantic model on which the Service
+Cutter is built on.
 
-list:
+![Coupling Criteria Catalog](https://raw.githubusercontent.com/ServiceCutter/ServiceCutter/master/CC-Cards/CouplingCatalog.png)
 
 * [[CC-1 Identity & Lifecycle Commonality]]
 * [[CC-2 Semantic Proximity]]
