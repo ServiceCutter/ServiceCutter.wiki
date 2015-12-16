@@ -1,7 +1,4 @@
-
-- ccs png machen und einbauen
-
-catalog png
+![Coupling Criteria Catalog](https://raw.githubusercontent.com/ServiceCutter/ServiceCutter/master/CC-Cards/CouplingCatalog.png)
 
 list:
 
