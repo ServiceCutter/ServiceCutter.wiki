@@ -37,6 +37,8 @@ TODO describe fk references in use cases
 }
 ```
 
-Relevant coupling criteria:
+
+## Relevant coupling criteria
+
 * [[CC-2 Semantic Proximity]]
 * [[CC-5 Latency]]
