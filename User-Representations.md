@@ -2,11 +2,3 @@ A user representation is a concept familiar to the architect that can be used to
 
 png mapping
 
-* Shared owner groups
-* Aggregates
-* Entities
-* Predefined services
-* Separated security zones
-* Security access groups
-* Compatibilities
-
