@@ -38,6 +38,8 @@ The available characteristics are available on the cards of the correspoding cou
 
 JSON Schema to validate the file: [ServiceCutter/Samples/JSONSchema_2_user_representations.json](https://github.com/ServiceCutter/ServiceCutter/blob/master/Samples/JSONSchema_2_user_representations.json)
 
+Online Validator: [www.jsonschemavalidator.net](http://www.jsonschemavalidator.net/)
+
 ## Relevant coupling criteria
 
 * [[CC-4 Structural Volatility]]
