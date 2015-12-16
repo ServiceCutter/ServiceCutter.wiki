@@ -1,6 +1,7 @@
-TODO intro.
+Use cases can be imported. They primarly describe the [[Semantic Proximity|CC-2 Semantic Proximity]] of a group of nanoentities.
 
-TODO describe fk references in use cases
+They can also be marked as latency critical which when results in [[Latency|CC-5 Latency]]. (See use case searchArticles in the sample below.)
+
 
 ## Sample file
 
