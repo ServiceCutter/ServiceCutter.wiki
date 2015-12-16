@@ -13,10 +13,10 @@ Cutter is built on.
 * [[CC-7 Availability Criticality]]
 * [[CC-8 Content Volatility]]
 * [[CC-9 Consistency Constraint]]
-* [[CC-10 Mutability]]
+* [[CC-10 Mutability]] (not implemented)
 * [[CC-11 Storage Similarity]]
 * [[CC-12 Predefined Service Constraint]]
-* [[CC-13 Network Traffic Similarity]]
+* [[CC-13 Network Traffic Similarity]] (not implemented)
 * [[CC-14 Security Contextuality]]
 * [[CC-15 Security Criticality]]
 * [[CC-16 Security Constraint]]
