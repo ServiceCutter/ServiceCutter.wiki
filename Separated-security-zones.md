@@ -1,4 +1,4 @@
-Separated security zones represent groups of nanoentities that should not be combined into a common service.
+Separated security zones represent groups of nanoentities that should not be combined into a common service. They are represented as [[Security Constraints|CC-16 Security Constraint]].
 
 # Sample file
 
