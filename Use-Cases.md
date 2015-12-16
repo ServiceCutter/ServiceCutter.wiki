@@ -40,6 +40,8 @@ They can also be marked as latency critical which when results in [[Latency|CC-5
 
 JSON Schema to validate the file: [ServiceCutter/Samples/JSONSchema_2_user_representations.json](https://github.com/ServiceCutter/ServiceCutter/blob/master/Samples/JSONSchema_2_user_representations.json)
 
+Online Validator: [www.jsonschemavalidator.net](http://www.jsonschemavalidator.net/)
+
 ## Relevant coupling criteria
 
 * [[CC-2 Semantic Proximity]]
