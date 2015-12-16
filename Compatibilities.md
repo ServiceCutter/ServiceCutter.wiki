@@ -13,7 +13,7 @@ Keys:
 ```json
 {
    "compatibilities":{
-      "availability":[
+      "availabilityCriticality":[
          {
             "characteristic":"Low",
             "nanoentities":[
