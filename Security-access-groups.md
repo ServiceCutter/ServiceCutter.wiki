@@ -1,4 +1,4 @@
-A security access group represents a group of nanoentities that share a common [[|Security Context|CC-14 Security Contextuality]].
+A security access group represents a group of nanoentities that can be accessed by a particular security role [[|Security Context|CC-14 Security Contextuality]].
 
 # Sample file
 
