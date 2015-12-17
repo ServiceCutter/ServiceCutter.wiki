@@ -20,7 +20,7 @@ A predefined service represents a service that already exists and and therefore 
 }
 ```
 
-JSON Schema to validate the file: [ServiceCutter/Samples/JSONSchema_2_user_representations.json](https://github.com/ServiceCutter/ServiceCutter/blob/master/Samples/JSONSchema_2_user_representations.json)
+JSON Schema to validate the file: [ServiceCutter/JSON_Schemas/2_userReps.json](https://github.com/ServiceCutter/ServiceCutter/blob/master/JSON_Schemas/2_userReps.json)
 
 Online Validator: [www.jsonschemavalidator.net](http://www.jsonschemavalidator.net/)
 
