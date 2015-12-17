@@ -13,6 +13,8 @@ Relationship type keys to be used in the import file:
 
 _Please note: The Service Cutter considers entities connected with an inheritance or a composition to have one [[Identity & Lifecycle|CC-1 Identity & Lifecycle Commonality]]. Example: Booking inherits from Transaction and has a composition to BookingItem. All three entities are coupled into a single lifecycle in the Service Cutter._
 
+We suggest to add an identifier nanoentity to each entity in order to be able to handle references in use cases.
+
 ## Sample file
 
 ```json
