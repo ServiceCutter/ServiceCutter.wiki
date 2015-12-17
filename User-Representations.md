@@ -12,6 +12,6 @@ Each user representation is introduced using a wiki page with a sample file.
 * [[Security access groups]]
 * [[Compatibilities]]
 
-The ERM is used to initially import a system ("Upload file" button), all other User Representations are used to enhance the system ("Upload User Representations" button).
+The ERM is used to initially import a system ("Upload file" button), all other user representations are used to enhance the system ("Upload User Representations" button).
 
 ![User Representations to Coupling Criteria Catalog](https://raw.githubusercontent.com/ServiceCutter/ServiceCutter/master/CC-Cards/UserRep-CC.png)
