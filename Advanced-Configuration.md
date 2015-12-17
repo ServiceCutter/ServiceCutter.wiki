@@ -6,7 +6,11 @@ The user interface is an Angular single page app and requests RESTful HTTP servi
 
 # Coupling Criteria Catalog
 
-The catalog is defined in `data.sql`. All coupling criteria and characterizations are maintained in this file. Characteristics and Coupling Criteria of type "Compatibility" can be added in this file. Other Coupling Criteria also require a scorer (`Scorer.class`) implementation.
+The catalog is defined in `data.sql`. All coupling criteria and characterizations are maintained in this file. 
+
+* New characteristics only have to be added to the `data.sql`.
+* Coupling criteria of type "Compatibility" also require and enhancement of the importer (see `Compatibilities.class`).
+* All other coupling criteria also require an enhancement of the importer (see `UserRepresentationContainer`) and a scorer (`Scorer.class`) implementation.
 
 # Deployment Configuration
 
