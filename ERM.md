@@ -17,49 +17,52 @@ _Please note: The Service Cutter considers entities connected with an inheritanc
 
 ```json
 {
-   "name":"Booking",
-   "entities":[
-      {
-         "name":"Customer",
-         "nanoentities":[
-            "firstname",
-            "name",
-            "street",
-            "city",
-            "accountNr",
-            "creditCard"
-         ]
-      },
-      {
-         "name":"Booking",
-         "nanoentities":[
-            "bookingDate",
-            "paymentDate",
-            "totalPrice",
-            "bookingState"
-         ]
-      },
-      {
-         "name":"Article",
-         "nanoentities":[
-            "articleName",
-            "price",
-            "serial"
-         ]
-      }
-   ],
-   "relations":[
-      {
-         "origin":"Booking",
-         "destination":"Article",
-         "type":"AGGREGATION"
-      },
-      {
-         "origin":"Booking",
-         "destination":"Customer",
-         "type":"AGGREGATION"
-      }
-   ]
+  "name" : "Booking",
+  "entities": [
+    {
+      "name": "Customer",
+      "nanoentities": [
+			"customerIdentifier",
+      		"firstname",
+      		"name",
+			"street",
+			"city",
+			"accountNr",
+			"creditCard"
+      ]
+    },
+    {
+      "name": "Booking",
+      "nanoentities": [
+		  "bookingIdentifier",
+          "bookingDate",
+          "paymentDate",
+          "totalPrice",
+          "bookingState"
+      ]
+    },
+    {
+      "name": "Article",
+      "nanoentities": [
+		  "articleIdentifier",
+          "articleName",
+          "price",
+          "serial"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "origin": "Booking",
+      "destination": "Article",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Booking",
+      "destination": "Customer",
+      "type": "AGGREGATION"
+    }
+  ]
 }
 ```
 
