@@ -10,9 +10,9 @@ The catalog is defined in `data.sql`. All coupling criteria and characterization
 
 # Deployment Configuration
 
-The Service Cutter is based on Spring Boot relies on the auto-configuration of Spring Boot for most things.
+The Service Cutter is based on Spring Boot and relies on the auto-configuration of Spring Boot for most things.
 
-Sprint Boot Documentation on [Externalized Configuration](http://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#boot-features-external-config)
+* see Sprint Boot Documentation on [Externalized Configuration](http://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#boot-features-external-config)
 
 A sample for a production ready configuration can be extracted from the Docker files.
 
