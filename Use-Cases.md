@@ -2,7 +2,7 @@ Use cases can be imported. They primarly describe the [[Semantic Proximity|CC-2 
 
 They can also be marked as latency critical which when results in [[Latency|CC-5 Latency]]. (See use case searchArticles in the sample below.)
 
-Use cases are defined by the nanoentities read and written. One challenge is how to model references to entities. We suggest to define a nanoentitity "xxIdentifier" for each entity and . If fore example the Booking entity references one or mu
+Use cases are defined by the nanoentities read and written. One challenge is how to model references to entities. We suggest to define a nanoentitity "xxIdentifier" for each entity and this nanoentities to the _nanoentitiesRead_ if a reference needs to accessed or written. If fore example the Booking entity references an Article, the _createBooking_ use cases contains the _Article.articleIdentifier_ in its _nanoentitiesRead_ list. 
 
 ## Sample file
 
