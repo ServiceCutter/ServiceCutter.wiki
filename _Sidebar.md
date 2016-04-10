@@ -12,3 +12,4 @@
   * [[Compatibilities]]
 * [[Coupling Criteria]]
 * [[Advanced Configuration]]
+* [[Runtime Performance Tests]]
