@@ -1,5 +1,7 @@
 * [[Home]]
 * [[Concepts]]
+  * [[Usage Scenarios]]
+  * [[Decomposition Questionnaire]]
 * [[User Representations]]
   * [[ERM]]
   * [[Use Cases]]
