@@ -1,6 +1,7 @@
 The following questionnaire is based on the coupling criteria and aims to fulfill the
-principles of good service decomposition. In a good decomposition solution, the answer to all
-those questions should be yes.
+principles of good service decomposition. 
+
+In a good decomposition solution, the answer to all those questions should be yes.
 
 1. Does the service cut comply all constraint criteria?
 2. Does the service cut combine as few nanoentities with diverging characteristics into one service as possible?
