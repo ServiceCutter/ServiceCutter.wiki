@@ -4,7 +4,7 @@ Cutter is built on.
 
 ![Coupling Criteria Catalog](https://raw.githubusercontent.com/ServiceCutter/ServiceCutter/master/CC-Cards/CouplingCatalog.png)
 
-* [[CC 1 Identity & Lifecycle Commonality]]
+* [[CC 1 Identity and Lifecycle Commonality]]
 * [[CC-2 Semantic Proximity]]
 * [[CC-3 Shared Owner]]
 * [[CC-4 Structural Volatility]]
