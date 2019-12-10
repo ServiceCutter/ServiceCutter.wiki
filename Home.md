@@ -17,4 +17,5 @@ In our tests, we successfully decomposed two sample applications. Most scenarios
 
 ## More Information 
 
+* [Service Cutter: A Systematic Approach to Service Decomposition](https://link.springer.com/chapter/10.1007/978-3-319-44482-6_12), Springer LNCS, proceedings of ECSOC 2016 ([PDF](https://www.researchgate.net/profile/Olaf_Zimmermann2/publication/307873263_Service_Cutter_A_Systematic_Approach_to_Service_Decomposition/links/5c8f6b2392851c1df948716d/Service-Cutter-A-Systematic-Approach-to-Service-Decomposition.pdf))
 * [Service Cutter - A Structured Way to Service Decomposition ](https://eprints.hsr.ch/476/), thesis report in [eprints](https://eprints.hsr.ch/), the institutional repository of HSR FHO
