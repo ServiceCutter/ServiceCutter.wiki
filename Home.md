@@ -14,3 +14,7 @@ while promoting high cohesion within a service.
 In our tests, we successfully decomposed two sample applications. Most scenarios resulted in applicable service cuts while others were inadequate. These results suggest that our structured and automated way to assist service decomposition decisions is a promising approach. The thesis lays the foundation for further research in this area.
 
 ![Screenshot Service Cutter](https://github.com/ServiceCutter/ServiceCutter/blob/master/ServiceCutter.png)
+
+## More Information 
+
+* [Service Cutter - A Structured Way to Service Decomposition ](https://eprints.hsr.ch/476/), thesis report in [eprints](https://eprints.hsr.ch/), the institutional repository of HSR FHO
